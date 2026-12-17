@@ -175,3 +175,174 @@ header p {
   max-width: 550px;
   margin-top: 20px;
 }
+
+
+.dashboard {
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(38, 59, 128, 0.10);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dashboard-header h2 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+#dashboardWelcome {
+  color: var(--muted);
+}
+
+#logoutButton {
+  padding: 11px 18px;
+  background: #fff0f1;
+  color: #b52b36;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.dashboard-content {
+  margin-top: 28px;
+}
+
+.dashboard-content h3 {
+  margin-bottom: 17px;
+}
+
+.dashboard-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+}
+
+.dashboard-card {
+  text-align: left;
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #f8f9ff, #f0edff);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  border-color: #a99be6;
+  box-shadow: 0 8px 20px rgba(65, 55, 130, 0.10);
+}
+
+.dashboard-card h4 {
+  color: var(--primary);
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.dashboard-card span {
+  color: var(--secondary);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+#featureView {
+  margin-top: 10px;
+}
+
+#backButton {
+  padding: 10px 15px;
+  margin-bottom: 22px;
+  background: #eeedff;
+  color: var(--primary);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#featureContent h2 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+#featureContent>p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.feature-message {
+  margin-top: 16px;
+  padding: 13px;
+  border-radius: 8px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.feature-message.error {
+  background: #fff3f3;
+  color: #a52b35;
+}
+
+.feature-message.success {
+  background: #eafaf1;
+  color: #187747;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #eeedff;
+  color: var(--primary);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-danger {
+  background: #fff0f1;
+  color: #b52b36;
+}
+
+.status-available {
+  color: #187747;
+  font-weight: bold;
+}
+
+.status-reserved {
+  color: #b52b36;
+  font-weight: bold;
+}
+
+.inline-field {
+  max-width: 260px;
+  margin-bottom: 20px;
+}
