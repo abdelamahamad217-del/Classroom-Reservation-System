@@ -8,6 +8,80 @@
     <script src="Js/script.js" defer></script>
 </head>
 <body>
+    <header>
+        <h1>CRMS</h1>
+        <p> Classroom Reservation System</p>
+    </header>
+
     
+    
+    <main class="container">
+    <section class="welcome-section" id="welcomeSection">
+
+            <h2>Welcome to  Classroom Reservation System</h2>
+            <p>Login as:</p>
+
+            <div class="role-container">
+                <button type="button" class="role-button" data-role="Student">Student</button>
+                <button type="button" class="role-button" data-role="Class Representative">Class Representative</button>
+                <button type="button" class="role-button" data-role="Instructor">Instructor</button>
+                <button type="button" class="role-button" data-role="Classroom Coordinator">Classroom Coordinator</button>
+            </div>
+
+            <p id="message" aria-live="polite">Please select your role.</p>
+
+                       <form id="loginForm">
+                <label for="userId">User ID</label>
+                <input type="text" id="userId" placeholder="Enter your ID">
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name">
+
+                <button type="submit" id="continueButton">Continue</button>
+            </form>
+
+        </section>
+
+        <section class="dashboard" id="dashboard" hidden>
+
+            <div class="dashboard-header">
+                <div>
+                    <h2 id="dashboardTitle">Dashboard</h2>
+                    <p id="dashboardWelcome"></p>
+                </div>
+
+                <button type="button" id="logoutButton">Logout</button>
+            </div>
+
+            <div class="dashboard-content">
+
+                <div id="dashboardHome">
+                    <h3>Menu</h3>
+                    <div id="dashboardOptions" class="dashboard-options"></div>
+                </div>
+
+                <div id="featureView" hidden>
+                    <button type="button" id="backButton">← Back to Menu</button>
+                    <div id="featureContent"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+   
+
+        
+
+    </main>
+
+
+
+    <footer>
+        <p>CRMS &copy; 2026</p>
+    </footer>
+
+
+
 </body>
 </html>
