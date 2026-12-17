@@ -53,3 +53,125 @@ header p {
   max-width: 1050px;
   margin: 40px auto;
 }
+
+
+.welcome-section {
+  max-width: 700px;
+  margin: auto;
+  padding: 35px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(38, 59, 128, 0.10);
+  text-align: center;
+}
+
+.welcome-section h2 {
+  margin-bottom: 10px;
+  font-size: 27px;
+}
+
+.welcome-section>p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+
+.role-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 25px 0;
+}
+
+.role-button {
+  padding: 17px 12px;
+  border: 1px solid #d9def0;
+  border-radius: 11px;
+  background: #f8f9ff;
+  color: var(--primary);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.role-button:hover {
+  border-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+.role-button.selected {
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 5px 15px rgba(83, 65, 165, 0.22);
+}
+
+#message {
+  min-height: 24px;
+  margin: 12px 0;
+  color: #187747;
+  font-weight: bold;
+}
+
+
+#loginForm {
+  max-width: 450px;
+  margin: 20px auto 0;
+  text-align: left;
+}
+
+#loginForm label,
+.feature-form label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+  color: var(--text);
+}
+
+#loginForm input,
+.feature-form input,
+.feature-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fbfcff;
+  font-size: 15px;
+}
+
+.feature-form input[readonly] {
+  background: #eef0f8;
+  color: var(--muted);
+}
+
+#loginForm input:focus,
+.feature-form input:focus,
+.feature-form select:focus {
+  outline: 2px solid #c9baff;
+  border-color: var(--secondary);
+}
+
+#continueButton,
+.feature-form button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#continueButton:hover,
+.feature-form button[type="submit"]:hover {
+  opacity: 0.9;
+}
+
+.feature-form {
+  max-width: 550px;
+  margin-top: 20px;
+}
